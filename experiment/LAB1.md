@@ -1,4 +1,3 @@
-## Experiment 1:Basics of `Python`
 ## Experiment 1: Introducing Python as a Tool for Computational Mathematics
 
 ### Aim
