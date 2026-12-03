@@ -24,6 +24,7 @@ Write and execute foundational Python programs demonstrating: (1) Hello World, (
 
 
 
+
 ### Result and Discussion
 Executed core Python programming constructs including arithmetic operations, data types, list manipulations, loops, conditional branching, user-defined functions, file I/O, and exception handling.
 
