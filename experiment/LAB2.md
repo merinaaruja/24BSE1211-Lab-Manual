@@ -21,82 +21,13 @@ Introduce the scientific Python libraries `NumPy`, `SymPy`, and `Matplotlib` as 
 1. **NumPy:** Create 1D array `[1, 2, 3, 4, 5]` and 2D array `[[1, 2, 3], [4, 5, 6]]`; evaluate element-wise operations on `a = [1, 2, 3]` and `b = [4, 5, 6]`; compute $\sin([0, \pi/2, \pi])$, $e^a$, and $\sqrt{a}$; reshape `np.arange(6)` to `(2,3)`; slice and aggregate arrays; and broadcast a 1D array across a 2D array.
 2. **SymPy:** Simplify and expand $x^2 + 2x + 1 = (x+1)^2$; solve $x^2 - 4 = 0$; differentiate and integrate $f(x) = \sin(x)e^x$; evaluate $\lim_{x \to 0} \frac{\sin x}{x}$; and compute the Maclaurin series of $e^x$ up to $O(x^6)$.
 3. **Matplotlib:** Plot line and scatter data $x = [1, 2, 3, 4, 5], y = [2, 3, 5, 7, 11]$, categorical bar charts, and normal distribution histograms.
-
-```{pyodide-python}
-import numpy as np
-import sympy as sp
-import matplotlib.pyplot as plt
-
-# ==========================================
-# 1. Basic Usage of NumPy
-# ==========================================
-array_1d = np.array([1, 2, 3, 4, 5])
-array_2d = np.array([[1, 2, 3], [4, 5, 6]])
-zeros_arr = np.zeros((2, 3))
-ones_arr = np.ones((2, 3))
-range_array = np.arange(10)
-linspace_array = np.linspace(0, 1, 5)
-
-print("=== 1. NUMPY ARRAYS & OPERATIONS ===")
-print("1D Array:", array_1d, "| Linspace Array:", linspace_array)
-print("2D Array:\n", array_2d)
-
-a = np.array([1, 2, 3])
-b = np.array([4, 5, 6])
-print("Element-wise -> Add:", a + b, "| Sub:", a - b, "| Mul:", a * b, "| Div:", np.round(a / b, 3))
-
-angles = np.array([0, np.pi / 2, np.pi])
-print("Sine Values:", np.round(np.sin(angles), 4))
-print("Exponential e^a:", np.round(np.exp(a), 4), "| Sqrt(a):", np.round(np.sqrt(a), 4))
-
-reshaped_array = np.arange(6).reshape((2, 3))
-indices = [0, 2, 4]
-print("Element at index 2:", array_1d[2], "| Slice [1:4]:", array_1d[1:4], "| Fancy [0,2,4]:", array_1d[indices])
-print(f"Aggregations -> Sum: {np.sum(array_1d)}, Mean: {np.mean(array_1d)}, Max: {np.max(array_1d)}, Min: {np.min(array_1d)}")
-print("Broadcasted 2D + 1D:\n", array_2d + np.array([1, 2, 3]))
-
-# ==========================================
-# 2. Basic Usage of SymPy
-# ==========================================
-x, y = sp.symbols('x y')
-expr = x**2 + 2*x + 1
-eq = sp.Eq(x**2 - 4, 0)
-f_calc = sp.sin(x) * sp.exp(x)
-
-print("\n=== 2. SYMPY SYMBOLIC COMPUTATION ===")
-print("Simplified:", sp.simplify(expr), "| Expanded (x+1)^2:", sp.expand((x + 1)**2))
-print("Solutions of x^2 - 4 = 0:", sp.solve(eq, x))
-print("Derivative of sin(x)*e^x:", sp.diff(f_calc, x))
-print("Integral of sin(x)*e^x  :", sp.integrate(f_calc, x))
-print("Limit of sin(x)/x -> 0  :", sp.limit(sp.sin(x) / x, x, 0))
-print("Series of e^x (order 6) :", sp.series(sp.exp(x), x, 0, 6))
-
-# ==========================================
-# 3. Basic Usage of Matplotlib
-# ==========================================
-x_data = [1, 2, 3, 4, 5]
-y_data = [2, 3, 5, 7, 11]
-categories = ['A', 'B', 'C', 'D']
-values = [4, 7, 1, 8]
-np.random.seed(ROLL_SEED)
-hist_data = np.random.randn(1000)
-
-fig, axes = plt.subplots(1, 3, figsize=(12, 3.5))
-
-axes[0].plot(x_data, y_data, color='green', marker='o', linestyle='dashed', linewidth=2, markersize=8)
-axes[0].set_xlabel('x-axis'); axes[0].set_ylabel('y-axis'); axes[0].set_title('Customized Line & Scatter Plot')
-axes[0].grid(True, alpha=0.3)
-
-axes[1].bar(categories, values, color=['royalblue', 'teal', 'darkorange', 'crimson'])
-axes[1].set_xlabel('Categories'); axes[1].set_ylabel('Values'); axes[1].set_title('Basic Bar Plot')
-
-axes[2].hist(hist_data, bins=30, color='steelblue', edgecolor='white')
-axes[2].set_xlabel('Value'); axes[2].set_ylabel('Frequency'); axes[2].set_title('Basic Histogram (N=1000)')
-
-plt.tight_layout()
-plt.show()
-```
-
+### Python
+<img width="291" height="206" alt="image" src="https://github.com/user-attachments/assets/908959df-b870-4a0a-864b-4b741a3cd9fa" />
+<img width="595" height="164" alt="image" src="https://github.com/user-attachments/assets/06138806-ab7d-4c5b-a7cf-e2b8ecf82fdc" />
+<img width="742" height="81" alt="image" src="https://github.com/user-attachments/assets/0147065d-8a56-4b97-af09-bc137010edbd" />
+<img width="514" height="227" alt="image" src="https://github.com/user-attachments/assets/bd14fbfd-9e2b-44a0-bdde-1f2cb7735608" />
+<img width="658" height="218" alt="image" src="https://github.com/user-attachments/assets/349a79fe-83c3-4e4c-af43-9e1aaad8ecf9" />
+<img width="650" height="121" alt="image" src="https://github.com/user-attachments/assets/80ca91f2-bc72-499e-b0ca-333448956705" />
 ### Result and Discussion
 Practiced vectorized array creation, slicing, and broadcasting in `NumPy`, exact symbolic differentiation, integration, limits, and series expansions in `SymPy`, and scientific plotting in `Matplotlib`.
 
